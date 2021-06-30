@@ -1,0 +1,3 @@
+# Welcome to the GlitchCode wiki!
+Table of Contents:
+1. How to create addon?
