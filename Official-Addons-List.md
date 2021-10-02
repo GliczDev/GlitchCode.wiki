@@ -1,4 +1,3 @@
-# Official Addons List
 ## Addons
 - Currently nothing is here...
 ## Syntax Highlighting
